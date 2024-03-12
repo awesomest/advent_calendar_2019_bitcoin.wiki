@@ -1,0 +1,1 @@
+[Bitcoinの過去データ](https://jp.investing.com/crypto/bitcoin/btc-jpy-historical-data)
